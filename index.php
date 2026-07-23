@@ -9,22 +9,14 @@ $newArrivals = array_filter($products, function($p) { return !empty($p['is_new']
 $bestSellers = array_filter($products, function($p) { return !empty($p['is_bestseller']); });
 ?>
 
-<!-- ==========================================================================
-     1. DEDICATED MOBILE HERO EXPERIENCE (IMAGE FIRST ON MOBILE, TEXT ON DESKTOP)
-     ========================================================================== -->
+<!-- 1. HERO SECTION -->
 <section class="relative bg-theme-main border-b border-theme pt-4 pb-8 lg:pt-8 lg:pb-10 px-4 sm:px-6 lg:px-8 transition-colors">
   <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
     
-    <!-- PRODUCT CAROUSEL (SHOWN FIRST ON MOBILE: order-1 lg:order-2) -->
     <div class="lg:col-span-6 space-y-3 order-1 lg:order-2">
-      
-      <!-- MAIN FEATURED CAROUSEL STAGE -->
       <div class="relative bg-theme-card border border-theme rounded-sm overflow-hidden shadow-md h-[270px] sm:h-[340px] lg:h-[370px]">
-        
-        <!-- CAROUSEL TRACK -->
         <div id="hero-carousel-track" class="relative w-full h-full" aria-label="Hero Products Carousel">
           
-          <!-- SLIDE 0: NECKLACE -->
           <div class="hero-slide absolute inset-0 opacity-100 transition-opacity duration-700 ease-in-out flex flex-col">
             <img src="assets/images/imperial_pendant.png" alt="Imperial Radiance Pendant Necklace" class="w-full h-[74%] object-cover">
             <div class="p-3 sm:p-3.5 bg-theme-card border-t border-theme flex items-center justify-between">
@@ -41,7 +33,6 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
             </div>
           </div>
 
-          <!-- SLIDE 1: WATCH -->
           <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700 ease-in-out flex flex-col">
             <img src="assets/images/imperial_watch.png" alt="Imperial Gold Chronograph Watch" class="w-full h-[74%] object-cover">
             <div class="p-3 sm:p-3.5 bg-theme-card border-t border-theme flex items-center justify-between">
@@ -58,7 +49,6 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
             </div>
           </div>
 
-          <!-- SLIDE 2: EARRINGS -->
           <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700 ease-in-out flex flex-col">
             <img src="assets/images/gold_earrings.png" alt="Gold Crystal Drop Earrings" class="w-full h-[74%] object-cover">
             <div class="p-3 sm:p-3.5 bg-theme-card border-t border-theme flex items-center justify-between">
@@ -75,7 +65,6 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
             </div>
           </div>
 
-          <!-- SLIDE 3: PERFUME -->
           <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-700 ease-in-out flex flex-col">
             <img src="assets/images/nocturne_extrait.png" alt="Nocturne Extrait 50ml" class="w-full h-[74%] object-cover">
             <div class="p-3 sm:p-3.5 bg-theme-card border-t border-theme flex items-center justify-between">
@@ -94,17 +83,14 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
 
         </div>
 
-        <!-- MANUAL ARROWS -->
         <button id="hero-prev-btn" aria-label="Previous Featured Product" class="absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-theme-card/90 border border-theme text-theme-primary hover:text-theme-blush flex items-center justify-center transition-colors shadow-sm z-10">
           <i class="fa-solid fa-chevron-left text-xs" aria-hidden="true"></i>
         </button>
         <button id="hero-next-btn" aria-label="Next Featured Product" class="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-theme-card/90 border border-theme text-theme-primary hover:text-theme-blush flex items-center justify-center transition-colors shadow-sm z-10">
           <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
         </button>
-
       </div>
 
-      <!-- SYNCHRONIZED THUMBNAIL STRIP -->
       <div id="hero-thumb-strip" class="flex items-center space-x-2.5 overflow-x-auto scrollbar-none pb-0.5 pt-0.5">
         <button data-index="0" aria-label="View Necklace details" class="hero-thumb-card active border-2 border-theme-gold scale-105 opacity-100 transition-all duration-300 bg-theme-card p-1.5 rounded-xs flex items-center space-x-2 min-w-[125px] flex-1 text-left focus:outline-none shadow-xs">
           <img src="assets/images/imperial_pendant.png" alt="Necklace Thumbnail" class="w-8 h-8 sm:w-9 sm:h-9 object-cover rounded-xs border border-theme flex-shrink-0">
@@ -141,7 +127,6 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
 
     </div>
 
-    <!-- TEXT & VALUE PROP (SHOWN SECOND ON MOBILE: order-2 lg:order-1) -->
     <div class="lg:col-span-6 space-y-4 text-center lg:text-left order-2 lg:order-1">
       <div class="inline-flex items-center space-x-2 px-3 py-1 border border-theme-blush bg-theme-card rounded-full text-[10px] sm:text-[11px] tracking-wider text-theme-blush font-medium shadow-xs">
         <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
@@ -166,7 +151,6 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
         </a>
       </div>
 
-      <!-- ELEGANT PILL CARDS WITH SUBTLE BACKGROUNDS FOR TRUST POINTS -->
       <div class="pt-3 border-t border-theme/60 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs">
         <div class="inline-flex items-center px-3 py-1.5 rounded-full border border-theme bg-theme-card text-theme-primary font-medium shadow-xs text-[11px]">
           <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> From ₦8,500
@@ -183,10 +167,7 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
   </div>
 </section>
 
-
-<!-- ==========================================================================
-     2. FEATURED PRODUCTS (HORIZONTAL CAROUSEL STRIP WITH SPACING)
-     ========================================================================== -->
+<!-- 2. FEATURED PRODUCTS -->
 <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-theme">
   <div class="flex items-center justify-between mb-6">
     <div>
@@ -227,10 +208,7 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
   </div>
 </section>
 
-
-<!-- ==========================================================================
-     3. SHOP BY CATEGORY (PROMINENT MOBILE IMAGERY)
-     ========================================================================== -->
+<!-- 3. SHOP BY CATEGORY -->
 <section class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-theme">
   <div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
     <span class="text-xs uppercase tracking-widest text-theme-blush font-semibold">Explore Departments</span>
@@ -294,10 +272,132 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
   </div>
 </section>
 
+<!-- 4. TRENDING PRODUCTS -->
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-theme">
+  <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-10 gap-4">
+    <div>
+      <span class="text-xs uppercase tracking-widest text-theme-blush font-semibold">🔥 High Demand</span>
+      <h2 class="font-serif-luxury text-3xl sm:text-4xl text-theme-primary font-normal">Trending Products</h2>
+    </div>
+    <a href="collections.php" class="btn-gold-outline text-xs py-2 px-4">
+      View Entire Collection &rarr;
+    </a>
+  </div>
 
-<!-- ==========================================================================
-     11. FINAL WHATSAPP CONVERSION CTA
-     ========================================================================== -->
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+    <div class="lg:col-span-5 bg-theme-card border border-theme rounded-sm overflow-hidden flex flex-col justify-between group shadow-sm">
+      <div class="relative h-80 overflow-hidden bg-theme-secondary">
+        <img src="<?php echo $featuredMain['image']; ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <span class="absolute top-4 left-4 badge-blush">🔥 TRENDING #1</span>
+      </div>
+      <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+        <div>
+          <span class="text-[10px] uppercase tracking-widest text-theme-blush font-medium"><?php echo $featuredMain['collection']; ?></span>
+          <h3 class="font-serif-luxury text-2xl text-theme-primary mt-1"><?php echo $featuredMain['title']; ?></h3>
+          <p class="text-xs text-theme-secondary mt-2 leading-relaxed"><?php echo $featuredMain['description']; ?></p>
+        </div>
+        <div class="pt-4 border-t border-theme flex items-center justify-between">
+          <span class="font-serif-luxury text-2xl text-theme-gold font-semibold">₦<?php echo number_format($featuredMain['price']); ?></span>
+          <a href="<?php echo getWhatsAppUrl($featuredMain['title'], $featuredMain['category'], $featuredMain['price']); ?>" target="_blank" class="btn-gold text-xs py-2.5 px-5">
+            <i class="fa-brands fa-whatsapp text-sm mr-1.5"></i> Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <?php foreach ($trendingSide as $p): ?>
+        <div class="bg-theme-card border border-theme rounded-sm overflow-hidden flex flex-col justify-between group hover:border-theme-blush transition-all shadow-xs">
+          <div class="relative h-44 overflow-hidden bg-theme-secondary">
+            <img src="<?php echo $p['image']; ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-2 right-2 text-[9px] bg-emerald-950/80 border border-emerald-800/40 text-emerald-400 px-2 py-0.5 rounded-xs">✓ In Stock</span>
+          </div>
+          <div class="p-4 space-y-3 flex-grow flex flex-col justify-between">
+            <div>
+              <span class="text-[9px] uppercase tracking-wider text-theme-secondary"><?php echo $p['category']; ?></span>
+              <h4 class="font-serif-luxury text-base text-theme-primary truncate"><a href="product.php?slug=<?php echo $p['slug']; ?>"><?php echo $p['title']; ?></a></h4>
+            </div>
+            <div class="pt-2 border-t border-theme flex items-center justify-between">
+              <span class="font-serif-luxury text-base text-theme-gold font-semibold">₦<?php echo number_format($p['price']); ?></span>
+              <a href="<?php echo getWhatsAppUrl($p['title'], $p['category'], $p['price']); ?>" target="_blank" class="btn-gold-outline text-[10px] py-1 px-3">
+                <i class="fa-brands fa-whatsapp text-xs mr-1"></i> Order
+              </a>
+            </div>
+          </div>
+        </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+
+<!-- 7. SHOP BY OCCASION -->
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-theme bg-theme-secondary/20">
+  <div class="text-center max-w-2xl mx-auto space-y-2 mb-12">
+    <span class="text-xs uppercase tracking-widest text-theme-blush font-semibold">Gift & Celebration Collections</span>
+    <h2 class="font-serif-luxury text-3xl sm:text-4xl text-theme-primary font-normal">Shop By Occasion</h2>
+  </div>
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+    <a href="<?php echo getWhatsAppUrl('Birthday Gift Inquiry', 'Occasions', null); ?>" target="_blank" class="p-6 bg-theme-card border border-theme rounded-sm text-center space-y-3 group hover:border-theme-blush transition-all shadow-xs">
+      <div class="w-12 h-12 border border-theme-blush rounded-full flex items-center justify-center text-theme-blush text-xl mx-auto group-hover:scale-110 transition-transform">🎁</div>
+      <h4 class="font-serif-luxury text-base text-theme-primary">Birthday Gifts</h4>
+      <span class="text-[10px] text-theme-blush block">Gift Boxes &rarr;</span>
+    </a>
+    <a href="<?php echo getWhatsAppUrl('Wedding & Bridal Inquiry', 'Occasions', null); ?>" target="_blank" class="p-6 bg-theme-card border border-theme rounded-sm text-center space-y-3 group hover:border-theme-blush transition-all shadow-xs">
+      <div class="w-12 h-12 border border-theme-blush rounded-full flex items-center justify-center text-theme-blush text-xl mx-auto group-hover:scale-110 transition-transform">💍</div>
+      <h4 class="font-serif-luxury text-base text-theme-primary">Wedding</h4>
+      <span class="text-[10px] text-theme-blush block">Bridal Bands &rarr;</span>
+    </a>
+    <a href="<?php echo getWhatsAppUrl('Anniversary Gift Inquiry', 'Occasions', null); ?>" target="_blank" class="p-6 bg-theme-card border border-theme rounded-sm text-center space-y-3 group hover:border-theme-blush transition-all shadow-xs">
+      <div class="w-12 h-12 border border-theme-blush rounded-full flex items-center justify-center text-theme-blush text-xl mx-auto group-hover:scale-110 transition-transform">❤️</div>
+      <h4 class="font-serif-luxury text-base text-theme-primary">Anniversary</h4>
+      <span class="text-[10px] text-theme-blush block">Special Sets &rarr;</span>
+    </a>
+    <a href="<?php echo getWhatsAppUrl('Gifts for Her Inquiry', 'Occasions', null); ?>" target="_blank" class="p-6 bg-theme-card border border-theme rounded-sm text-center space-y-3 group hover:border-theme-blush transition-all shadow-xs">
+      <div class="w-12 h-12 border border-theme-blush rounded-full flex items-center justify-center text-theme-blush text-xl mx-auto group-hover:scale-110 transition-transform">👩</div>
+      <h4 class="font-serif-luxury text-base text-theme-primary">Gifts For Her</h4>
+      <span class="text-[10px] text-theme-blush block">Pendants & Sets &rarr;</span>
+    </a>
+    <a href="<?php echo getWhatsAppUrl('Gifts for Him Inquiry', 'Occasions', null); ?>" target="_blank" class="p-6 bg-theme-card border border-theme rounded-sm text-center space-y-3 group hover:border-theme-blush transition-all shadow-xs">
+      <div class="w-12 h-12 border border-theme-blush rounded-full flex items-center justify-center text-theme-blush text-xl mx-auto group-hover:scale-110 transition-transform">👨</div>
+      <h4 class="font-serif-luxury text-base text-theme-primary">Gifts For Him</h4>
+      <span class="text-[10px] text-theme-blush block">Watches & Rings &rarr;</span>
+    </a>
+    <a href="<?php echo getWhatsAppUrl('Everyday Wear Inquiry', 'Occasions', null); ?>" target="_blank" class="p-6 bg-theme-card border border-theme rounded-sm text-center space-y-3 group hover:border-theme-blush transition-all shadow-xs">
+      <div class="w-12 h-12 border border-theme-blush rounded-full flex items-center justify-center text-theme-blush text-xl mx-auto group-hover:scale-110 transition-transform">✨</div>
+      <h4 class="font-serif-luxury text-base text-theme-primary">Everyday Wear</h4>
+      <span class="text-[10px] text-theme-blush block">Chic Basics &rarr;</span>
+    </a>
+  </div>
+</section>
+
+<!-- 8. WHY CHOOSE AM JEWELLERY -->
+<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-theme">
+  <div class="text-center max-w-2xl mx-auto space-y-2 mb-12">
+    <span class="text-xs uppercase tracking-widest text-theme-blush font-semibold">The AM Difference</span>
+    <h2 class="font-serif-luxury text-3xl sm:text-4xl text-theme-primary font-normal">Why Choose AM Jewellery</h2>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="p-6 bg-theme-card border border-theme rounded-sm space-y-3 text-center">
+      <div class="w-12 h-12 border border-theme-gold rounded-full flex items-center justify-center text-theme-gold text-xl mx-auto"><i class="fa-solid fa-gem"></i></div>
+      <h3 class="font-serif-luxury text-xl">Curated Quality</h3>
+      <p class="text-xs text-theme-secondary leading-relaxed">Every necklace, watch, and perfume bottle is hand-inspected to guarantee lasting durability and shine.</p>
+    </div>
+    <div class="p-6 bg-theme-card border border-theme rounded-sm space-y-3 text-center">
+      <div class="w-12 h-12 border border-theme-gold rounded-full flex items-center justify-center text-theme-gold text-xl mx-auto"><i class="fa-solid fa-tag"></i></div>
+      <h3 class="font-serif-luxury text-xl">Accessible Prices</h3>
+      <p class="text-xs text-theme-secondary leading-relaxed">Luxury aesthetics starting from ₦8,500 without astronomical retail markups.</p>
+    </div>
+    <div class="p-6 bg-theme-card border border-theme rounded-sm space-y-3 text-center">
+      <div class="w-12 h-12 border border-theme-gold rounded-full flex items-center justify-center text-theme-gold text-xl mx-auto"><i class="fa-solid fa-truck-fast"></i></div>
+      <h3 class="font-serif-luxury text-xl">Nationwide Delivery</h3>
+      <p class="text-xs text-theme-secondary leading-relaxed">Fast, insured delivery to all 36 states across Nigeria in velvet presentation boxes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. FINAL WHATSAPP CONVERSION CTA -->
 <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto text-center space-y-6">
   <div class="inline-block p-4 border border-theme-blush rounded-full bg-theme-card text-theme-blush text-3xl shadow-xs">
     <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
@@ -305,11 +405,9 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
   
   <div class="space-y-3">
     <span class="text-xs uppercase tracking-widest text-theme-blush font-semibold">Have Questions or Ready to Order?</span>
-    <h2 class="font-serif-luxury text-3xl sm:text-4xl text-theme-primary font-normal">
-      Chat Directly With Us on WhatsApp
-    </h2>
+    <h2 class="font-serif-luxury text-3xl sm:text-4xl text-theme-primary font-normal">Chat Directly With Us on WhatsApp</h2>
     <p class="text-sm text-theme-secondary max-w-xl mx-auto font-light leading-relaxed">
-      Inquire about product availability, prices, custom ring sizing, or nationwide delivery across Nigeria. We’re ready to help you!
+      Inquire about product availability, prices, custom ring sizing, or nationwide delivery across Nigeria.
     </p>
   </div>
 
@@ -320,7 +418,6 @@ $bestSellers = array_filter($products, function($p) { return !empty($p['is_bests
   </div>
 </section>
 
-<!-- HERO CAROUSEL SCRIPT -->
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const slides = document.querySelectorAll('.hero-slide');

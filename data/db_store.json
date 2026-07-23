@@ -251,6 +251,24 @@
       "description": "Automated test item for runtime verification.",
       "is_new": true,
       "is_bestseller": false
+    },
+    {
+      "id": "test_1784820710962",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
     }
   ],
   "enquiries": [],
