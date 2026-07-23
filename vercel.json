@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "name": "am-jewellery-site",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/jewellery", "dest": "/jewellery.html" },
+    { "src": "/watches", "dest": "/watches.html" },
+    { "src": "/perfumes", "dest": "/perfumes.html" },
+    { "src": "/collections", "dest": "/collections.html" },
+    { "src": "/blog", "dest": "/blog.html" },
+    { "src": "/about", "dest": "/about.html" },
+    { "src": "/contact", "dest": "/contact.html" },
+    { "src": "/product", "dest": "/product.html" }
+  ]
+}

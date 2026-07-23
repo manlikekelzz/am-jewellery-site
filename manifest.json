@@ -1,0 +1,21 @@
+{
+  "name": "AM JEWELLERY & PERFUMES",
+  "short_name": "AM JEWELLERY",
+  "description": "Solid 18K gold fine jewellery paired with 35% concentration perfume extraits in refillable crystal decanters.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0E",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "assets/images/nocturne_ring.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/nocturne_ring.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

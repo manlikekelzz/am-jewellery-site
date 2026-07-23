@@ -1,0 +1,198 @@
+/* ==========================================================================
+   AM JEWELLERY & PARFUMS — LUXURY DESIGN SYSTEM & DUAL THEME CSS
+   Headings: Playfair Display
+   Body/UI: Inter
+   Default Theme: Soft Luxury
+   - Main Background: Warm Greige (#F5F2EC)
+   - Card Background: Soft Off-White (#FCFAF7)
+   - Primary Luxury Accent: Champagne Gold (#C8A45A)
+   - Secondary Feminine Accent: Muted Luxury Blush Pink (#D9A5B3 / #D8B4A6 / #E6C8CF)
+   - Typography: Warm Charcoal (#2D2A26)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* THEME 1: SOFT LUXURY (DEFAULT) */
+  --bg-main: #F5F2EC;
+  --bg-card: #FCFAF7;
+  --bg-secondary: #EFECE5;
+  --text-primary: #2D2A26;
+  --text-secondary: #5A5650;
+  --text-muted: #847F77;
+  --border-color: #E2DDD5;
+  
+  /* PRIMARY ACCENT: CHAMPAGNE GOLD */
+  --accent-gold: #C8A45A;
+  --accent-gold-hover: #b08d44;
+  
+  /* SECONDARY FEMININE ACCENT: MUTED LUXURY BLUSH PINK */
+  --accent-blush: #D9A5B3;
+  --accent-blush-hover: #c5909e;
+  --accent-blush-soft: #D8B4A6;
+  --accent-blush-bg: #FAF0F2;
+  --accent-blush-border: #F0D5DA;
+
+  --shadow-sm: 0 2px 8px rgba(45, 42, 38, 0.04);
+  --shadow-md: 0 4px 16px rgba(45, 42, 38, 0.06);
+}
+
+/* THEME 2: MIDNIGHT LUXURY */
+[data-theme="midnight"] {
+  --bg-main: #0D0D0E;
+  --bg-card: #141416;
+  --bg-secondary: #1A1A1E;
+  --text-primary: #F7F5F0;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --border-color: #26262A;
+  --accent-gold: #D4AF37;
+  --accent-gold-hover: #b89628;
+  --accent-blush: #E5B2C0;
+  --accent-blush-hover: #d29db0;
+  --accent-blush-soft: #E2C2B8;
+  --accent-blush-bg: #22161A;
+  --accent-blush-border: #3A232B;
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* DYNAMIC THEMED UTILITIES */
+.bg-theme-main { background-color: var(--bg-main); }
+.bg-theme-card { background-color: var(--bg-card); }
+.bg-theme-secondary { background-color: var(--bg-secondary); }
+.text-theme-primary { color: var(--text-primary); }
+.text-theme-secondary { color: var(--text-secondary); }
+.text-theme-gold { color: var(--accent-gold); }
+.text-theme-blush { color: var(--accent-blush); }
+.border-theme { border-color: var(--border-color); }
+.border-theme-blush { border-color: var(--accent-blush-border); }
+
+/* SELECTIVE BLUSH ACCENT ELEMENTS */
+.nav-link-active {
+  color: var(--accent-blush) !important;
+  position: relative;
+}
+.nav-link-active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--accent-blush);
+  border-radius: 1px;
+}
+
+.section-label-blush {
+  display: inline-flex;
+  align-items: center;
+  space-x: 0.5rem;
+  padding: 0.25rem 0.85rem;
+  background-color: var(--accent-blush-bg);
+  border: 1px solid var(--accent-blush-border);
+  color: var(--accent-blush);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 9999px;
+}
+
+.badge-blush {
+  background-color: var(--accent-blush-bg);
+  border: 1px solid var(--accent-blush-border);
+  color: var(--accent-blush);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+}
+
+/* BUTTON STYLES */
+.btn-gold {
+  background-color: var(--accent-gold);
+  color: #FFFFFF;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-gold:hover {
+  background-color: var(--accent-gold-hover);
+  border-color: var(--accent-blush);
+  transform: translateY(-1px);
+}
+
+.btn-blush-outline {
+  background-color: transparent;
+  border: 1px solid var(--accent-blush);
+  color: var(--accent-blush);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-blush-outline:hover {
+  background-color: var(--accent-blush);
+  color: #FFFFFF;
+}
+
+.btn-gold-outline {
+  background-color: transparent;
+  border: 1px solid var(--accent-gold);
+  color: var(--accent-gold);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-gold-outline:hover {
+  border-color: var(--accent-blush);
+  color: var(--accent-blush);
+  background-color: var(--accent-blush-bg);
+}
+
+/* SCROLLBAR HIDING */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

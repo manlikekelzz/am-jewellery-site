@@ -1,0 +1,296 @@
+{
+  "products": [
+    {
+      "id": "p_001",
+      "slug": "rose-gold-gemstone-ring",
+      "title": "Rose Gold Morganite Gemstone Ring",
+      "category": "Jewellery",
+      "collection": "Radiance Collection",
+      "price": 24500,
+      "stock": 15,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Solid Rose Gold | Pink Morganite Gem",
+      "description": "Elegant rose gold ring featuring a cushion-cut soft pink morganite gemstone on warm silk.",
+      "is_new": true,
+      "is_bestseller": true
+    },
+    {
+      "id": "p_002",
+      "slug": "blush-velvet-gift-set",
+      "title": "Blush Velvet Gift Box & Jewellery Set",
+      "category": "Gift Sets",
+      "collection": "Gift Collection",
+      "price": 38000,
+      "stock": 12,
+      "status": "available",
+      "image": "assets/images/blush_gift_box.png",
+      "gallery": [
+        "assets/images/blush_gift_box.png"
+      ],
+      "specs": "Velvet Blush Packaging | Gold Chain & Earrings",
+      "description": "Luxury blush pink velvet gift box ready for birthday or anniversary gifting.",
+      "is_new": true,
+      "is_bestseller": true
+    },
+    {
+      "id": "p_003",
+      "slug": "imperial-radiance-pendant",
+      "title": "Imperial Radiance Pendant",
+      "category": "Jewellery",
+      "collection": "Imperial Radiance",
+      "price": 28000,
+      "stock": 10,
+      "status": "available",
+      "image": "assets/images/imperial_pendant.png",
+      "gallery": [
+        "assets/images/imperial_pendant.png"
+      ],
+      "specs": "18K Gold Plated Chain | Cubic Zirconia Pendant",
+      "description": "A delicate gold pendant necklace engineered to complement any outfit.",
+      "is_new": false,
+      "is_bestseller": true
+    },
+    {
+      "id": "p_004",
+      "slug": "nocturne-extrait-parfum",
+      "title": "Nocturne Extrait 50ml",
+      "category": "Perfumes",
+      "collection": "Nocturne Collection",
+      "price": 18500,
+      "stock": 25,
+      "status": "available",
+      "image": "assets/images/nocturne_extrait.png",
+      "gallery": [
+        "assets/images/nocturne_extrait.png"
+      ],
+      "specs": "35% Oil Concentration | All-Day Sillage",
+      "description": "Rich, warm fragrance extrait formulated for all-day projection in tropical climates.",
+      "is_new": true,
+      "is_bestseller": true
+    },
+    {
+      "id": "p_005",
+      "slug": "imperial-gold-watch",
+      "title": "Imperial Gold Chronograph Watch",
+      "category": "Watches",
+      "collection": "Imperial Collection",
+      "price": 35000,
+      "stock": 12,
+      "status": "available",
+      "image": "assets/images/imperial_watch.png",
+      "gallery": [
+        "assets/images/imperial_watch.png"
+      ],
+      "specs": "Japanese Quartz Movement | Water-Resistant Gold Strap",
+      "description": "Classic gold timepiece engineered with quartz accuracy and luxury styling.",
+      "is_new": true,
+      "is_bestseller": true
+    },
+    {
+      "id": "p_006",
+      "slug": "gold-crystal-earrings",
+      "title": "Gold Crystal Drop Earrings",
+      "category": "Jewellery",
+      "collection": "Radiance Collection",
+      "price": 8500,
+      "stock": 30,
+      "status": "available",
+      "image": "assets/images/gold_earrings.png",
+      "gallery": [
+        "assets/images/gold_earrings.png"
+      ],
+      "specs": "Hypoallergenic Gold Post | Crystal Accents",
+      "description": "Lightweight gold drop earrings perfect for daily wear or special evenings.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784817604085",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/nocturne_ring.png",
+      "gallery": [
+        "assets/images/nocturne_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784818153659",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784818244196",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784818423885",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784818504107",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784818611114",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784818816174",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    },
+    {
+      "id": "test_1784819111374",
+      "slug": "test-naira-product",
+      "title": "Test Gold Bracelet",
+      "category": "Jewellery",
+      "collection": "Test Collection",
+      "price": 15000,
+      "stock": 5,
+      "status": "available",
+      "image": "assets/images/rose_gold_ring.png",
+      "gallery": [
+        "assets/images/rose_gold_ring.png"
+      ],
+      "specs": "18K Gold Plated Finish",
+      "description": "Automated test item for runtime verification.",
+      "is_new": true,
+      "is_bestseller": false
+    }
+  ],
+  "enquiries": [],
+  "gallery": [
+    {
+      "id": "g_001",
+      "url": "assets/images/rose_gold_ring.png",
+      "title": "Rose Gold Morganite Gemstone Ring"
+    },
+    {
+      "id": "g_002",
+      "url": "assets/images/blush_gift_box.png",
+      "title": "Blush Velvet Gift Box"
+    },
+    {
+      "id": "g_003",
+      "url": "assets/images/imperial_pendant.png",
+      "title": "Imperial Radiance Pendant"
+    },
+    {
+      "id": "g_004",
+      "url": "assets/images/nocturne_extrait.png",
+      "title": "Nocturne Extrait 50ml"
+    },
+    {
+      "id": "g_005",
+      "url": "assets/images/imperial_watch.png",
+      "title": "Imperial Gold Watch"
+    },
+    {
+      "id": "g_006",
+      "url": "assets/images/gold_earrings.png",
+      "title": "Gold Crystal Earrings"
+    }
+  ],
+  "settings": {
+    "brand": "AM JEWELLERY & PERFUMES",
+    "whatsapp": "2348000000000",
+    "email": "contact@amjewellery.ng",
+    "currency": "₦",
+    "delivery_note": "Fast nationwide delivery across all 36 states in Nigeria."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "am-jeweller-site",
+  "version": "1.0.0",
+  "description": "AM Jewellery & Parfums Luxury Website & Owner CMS",
+  "main": "index.php",
+  "scripts": {
+    "dev": "C:\\xampp\\php\\php.exe -S localhost:3000"
+  },
+  "keywords": [
+    "jewellery",
+    "perfume",
+    "luxury",
+    "whatsapp",
+    "php"
+  ],
+  "author": "Antigravity AI",
+  "license": "ISC"
+}
